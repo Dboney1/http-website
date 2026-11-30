@@ -252,6 +252,12 @@ footer p {
     table {
         font-size: 16px;
     }
+
+    /* Keep HTTP versions and years together on small screens. */
+    table tr > :nth-child(-n+2) {
+        white-space: nowrap;
+        overflow-wrap: normal;
+    }
 }
 
 .home-page .site-header {
